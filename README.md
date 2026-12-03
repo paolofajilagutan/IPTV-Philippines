@@ -10,6 +10,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * A2Z
 * ALLTV 2
 * Kapamilya Channel HD
+* DZMM Teleradyo
 * Jeepney TV
 * CineMo
 * Knowledge Channel
