@@ -38,9 +38,9 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Moonbug Kids
 * Zarok TV Sorani
 * Zoo Moo
-* Rai Italia
-* RJ DigiTV
+* RJTV 29
 * Rock of Manila
+* Radyo Bandido TV
 * TV Maria
 * PBO
 * Viva Cinema
@@ -68,10 +68,11 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Hunan TV
 * Arirang TV
 * History
-* NKK World Japan
+* NHK World Japan
+* NHK BS
 * France 24
 * Bloomberg Asia
-* BBC World News
+* BBC News
 * CGTN Documentary
 * CCTN 47
 * Outdoor Channel
@@ -102,12 +103,13 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Living Asia Channel
 * FilAmTV Network
 * Vegas Life TV
-* DW
+* DW News
 * CNA
 * CCTV 4
 * Al Jazeera
 * Al Saudiya
-* Euronews
+* Euro News
+* TV% Monde
 * TV5 Monde Asie
 * TVE Internacional Asia Oceania
 * Asian Food Network Vietnam
@@ -118,6 +120,13 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Thrill
 * WION News
 * Star One
+* FOX News
+* SEA Today
+* BS Premium
+* XINGKONG
+* Discovery Asia
+* KBS World
+* KBS 2
 
 </details>
 
