@@ -112,7 +112,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Asian Food Network Vietnam
 * CFN Catholic Faith Network
 * Stingray Karaoke
-* Animal Planet
 * ABC Australia
 * TBN Asia
 * Thrill
