@@ -64,7 +64,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * HBO
 * Warner TV
 * ETWN
-* EWTN Asia-Pacific
 * Hunan TV
 * Arirang TV
 * History
@@ -74,6 +73,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Bloomberg Asia
 * BBC News
 * CGTN Documentary
+* CGTN Channel
 * CCTN 47
 * Outdoor Channel
 * Thrillers
@@ -104,7 +104,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * FilAmTV Network
 * Vegas Life TV
 * DW News
-* CNA
+* Channel News Asia
 * CCTV 4
 * Al Jazeera
 * Al Saudiya
