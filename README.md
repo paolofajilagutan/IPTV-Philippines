@@ -119,14 +119,10 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * TBN Asia
 * Thrill
 * WION News
-* Star One
-* FOX News
+* KIX TV
 * SEA Today
 * BS Premium
-* XINGKONG
-* Discovery Asia
 * KBS World
-* KBS 2
 
 </details>
 
