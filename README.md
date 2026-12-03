@@ -41,14 +41,12 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * RJ DigiTV
 * Rock of Manila
 * TV Maria
-* Radio Maria
 * PBO
 * Viva Cinema
 * Tagalized Movie Channel
 * Celestial Movies Pinoy
 * GMA
 * GTV
-* Hallypop
 * NET 25
 * INC TV
 * INC Radio
@@ -57,7 +55,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * CLTV 36
 * Abante News TV
 * Bilyonaryo News Channel
-* World at War
 * MUX JUAN
 * MUX LIFE
 * MUX SPORTS
@@ -94,6 +91,8 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * TAP TV
 * TAP Egde
 * TAP Sports
+* TAP Movies
+* TAP Action Flix
 * USA Today
 * FIFA + Italy
 * Hope Channel Philippines
@@ -116,8 +115,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * TBN Asia
 * Thrill
 * WION News
-* Aquarium Channel
-* BS Premium
 * Star One
 
 </details>
