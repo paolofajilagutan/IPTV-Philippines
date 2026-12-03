@@ -59,6 +59,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * MUX LIFE
 * MUX SPORTS
 * MUX MOVIE
+* Cinemax
 * HBO
 * Warner TV
 * ETWN
