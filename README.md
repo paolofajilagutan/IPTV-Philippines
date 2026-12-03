@@ -26,7 +26,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * RPTV
 * One Sports
 * One News
-* One PH
+* My Cignal
 * SolarFlix
 * Solar Sports
 * Light TV
