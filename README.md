@@ -10,37 +10,61 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * A2Z
 * ALLTV 2
 * Kapamilya Channel HD
+* ANC
 * DZMM Teleradyo
 * Jeepney TV
 * CineMo
+* Cinema One
 * Knowledge Channel
 * Metro Channel
+* MYX
+* PTV 4
 * IBC 13
 * Aliw Channel 23
 * DZRH News TV
 * TV5
+* RPTV
 * One Sports
+* One News
+* One PH
+* SolarFlix
+* Solar Sports
+* Light TV
+* GNN
+* Pinoy Xtream Channel
 * Cartoon Network
 * Animax
 * Moonbug Kids
 * Zarok TV Sorani
 * Zoo Moo
+* Rai Italia
+* RJ DigiTV
+* Rock of Manila
 * TV Maria
+* Radio Maria
 * PBO
 * Viva Cinema
 * Tagalized Movie Channel
+* Celestial Movies Pinoy
 * GMA
 * GTV
+* Hallypop
+* NET 25
 * INC TV
 * INC Radio
 * SMNI
 * CLTV 36
 * Abante News TV
 * Bilyonaryo News Channel
+* World at War
 * MUX JUAN
 * MUX LIFE
 * MUX SPORTS
 * MUX MOVIE
+* HBO
+* Warner TV
+* ETWN
+* EWTN Asia-Pacific
 * Hunan TV
 * Arirang TV
 * History
@@ -66,6 +90,8 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * NBA TV
 * Premier Sports
 * Premier Sports 2
+* TAP TV
+* TAP Egde
 * TAP Sports
 * USA Today
 * FIFA + Italy
@@ -86,6 +112,13 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * CFN Catholic Faith Network
 * Stingray Karaoke
 * Animal Planet
+* ABC Australia
+* TBN Asia
+* Thrill
+* WION News
+* Aquarium Channel
+* BS Premium
+* Star One
 
 </details>
 
