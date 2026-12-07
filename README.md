@@ -127,7 +127,10 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * KIX TV
 * SEA Today
 * BS Premium
-* KBS World
+* Rai Italia
+* Fashion One
+* Global Fashion Channel
+* In Travel
 
 </details>
 
