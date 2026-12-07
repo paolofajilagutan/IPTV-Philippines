@@ -50,6 +50,8 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Celestial Movies Pinoy
 * GMA
 * GTV
+* Heart of Asia
+* I Heart Movies
 * NET 25
 * INC TV
 * INC Radio
