@@ -50,8 +50,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Celestial Movies Pinoy
 * GMA
 * GTV
-* Heart of Asia
-* I Heart Movies
+* Hallypop
 * NET 25
 * INC TV
 * INC Radio
@@ -115,7 +114,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Al Saudiya
 * Euro News
 * TV% Monde
-* TV5 Monde Asie
 * TVE Internacional Asia Oceania
 * Asian Food Network Vietnam
 * CFN Catholic Faith Network
@@ -131,6 +129,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Fashion One
 * Global Fashion Channel
 * In Travel
+* TBN Asia
 
 </details>
 
