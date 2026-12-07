@@ -34,6 +34,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Pinoy Xtream Channel
 * Cartoon Network
 * Cartoonito
+* Nick Jr
 * Animax
 * Aniplus
 * Moonbug Kids
