@@ -261,7 +261,7 @@ https://stream.zeno.fm/sh37pvfd938uv
 https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3
 #EXTINF:-1 tvg-id="" tvg-logo="https://onlineradio.ph/uploads/img/91-5-win-radio-manila.jpg" group-title="Ph Live Radio",91.5 Win Radio
 https://stream.zeno.fm/nz4ydgnu6hhvv
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/113/fm-radio-philippines.60a60500.jpg" group-title="Ph Live Radio",92.3 FM RADIO Manila
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/113/fm-radio-philippines.60a60500.jpg" group-title="Ph Live Radio",92.3 FMR RADIO Manila
 http://us1.amfmph.com:8872/stream?type=.aac
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/209/monster-radio-rx-931-fm.bd515dec.png" group-title="Ph Live Radio",93.1 Monster Radio RX 
 https://in-icecast.eradioportal.com:8443/monsterrrx
