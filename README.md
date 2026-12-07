@@ -143,7 +143,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * 92.3 FMR RADIO Manila
 * 93.1 Monster Radio RX
 * 95.5 Eagle FM
-* 96.3 Easy Rock
+* 96.3 Easy Rock/WRock
 * 97.1 Barangay LS
 * 97.9 Home Radio
 * 98.7 The Master's Touch
