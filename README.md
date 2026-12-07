@@ -35,6 +35,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Cartoon Network
 * Cartoonito
 * Animax
+* Aniplus
 * Moonbug Kids
 * Zarok TV Sorani
 * Zoo Moo
@@ -93,6 +94,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Premier Sports 2
 * TAP TV
 * TAP Egde
+* TAP Silog
 * TAP Sports
 * TAP Movies
 * TAP Action Flix
