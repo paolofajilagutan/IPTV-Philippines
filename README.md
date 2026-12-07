@@ -140,15 +140,15 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * 89.9 Magic
 * 90.7 Love Radio
 * 91.5 Win Radio
-* 92.3 FM RADIO Manila
+* 92.3 FMR RADIO Manila
 * 93.1 Monster Radio RX
 * 95.5 Eagle FM
 * 96.3 Easy Rock
-* 96.3 WRocK
+* 97.1 Barangay LS
 * 97.9 Home Radio
 * 98.7 The Master's Touch
 * 101.1 Yes Fm
-* MOR 101.9 FM
+* 101.9 MOR FM
 * 102.7 Star FM
 * 105.9 True FM
 * 106.7 Energy FM
