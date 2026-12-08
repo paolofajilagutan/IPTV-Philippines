@@ -78,7 +78,6 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * CGTN Documentary
 * CGTN Channel
 * CCTN 47
-* MNB World
 * Thrillers
 * Bein Sports Xtra
 * Movie Sphere
