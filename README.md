@@ -78,7 +78,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * CGTN Documentary
 * CGTN Channel
 * CCTN 47
-* Outdoor Channel
+* MNB World
 * Thrillers
 * Bein Sports Xtra
 * Movie Sphere
@@ -113,7 +113,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Al Jazeera
 * Al Saudiya
 * Euro News
-* TV% Monde
+* TV5 Monde
 * TVE Internacional Asia Oceania
 * Asian Food Network Vietnam
 * CFN Catholic Faith Network
