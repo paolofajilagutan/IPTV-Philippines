@@ -90,7 +90,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * Persiana Junior
 * Yahoo! Finance
 * CNN
-* Ani-Blast
+* EdgeSport
 * NBA TV
 * Premier Sports
 * Premier Sports 2
