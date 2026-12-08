@@ -116,7 +116,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * TV5 Monde
 * TVE Internacional Asia Oceania
 * Asian Food Network
-* CFN Catholic Faith Network
+* Catholic Faith Network
 * Stingray Karaoke
 * ABC Australia
 * TBN Asia
