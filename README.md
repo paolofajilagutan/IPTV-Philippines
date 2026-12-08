@@ -69,7 +69,7 @@ IPTV Philippines Channel and Radio Station List 11/25/26
 * ETWN
 * Hunan TV
 * Arirang TV
-* History
+* Advisory Channel
 * NHK World Japan
 * NHK BS
 * France 24
